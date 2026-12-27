@@ -1,0 +1,7 @@
+{
+  "name": "Hello",
+  "author": "NightContainer",
+  "description": "Add a tab that says hello",
+  "banner": "images/banner.jpg",
+  "wideBanner": "images/wide-banner.jpg"
+}
